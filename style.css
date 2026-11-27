@@ -65,7 +65,30 @@
     margin: auto;
     justify-content: space-between;
 }
-
+.div9{
+    width: 500px;
+    border: 2px solid #eeeeee;
+    padding: 30px;
+    border-radius: 5px;
+}
+.div10{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.h2{
+    width: 400px;
+    text-align: center;
+    margin: auto;
+    padding: 200px 0px 50px 0px;
+}
+.dv1{
+    display: flex;
+    align-items: center;
+    max-width: 1150px;
+    margin: auto;
+    justify-content: space-between;
+}
 @media ( max-width: 500px) {
    .p1{
     display: none;
@@ -106,6 +129,18 @@
 .div8{
     flex-direction: column;
    
+}
+.h2{
+    width: 90%;
+    text-align: start;
+
+}
+.div9{
+    width: 75%;
+    margin: auto;
+}
+.dv2{
+    display: none;
 }
 
 }
