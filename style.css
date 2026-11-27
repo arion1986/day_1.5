@@ -125,6 +125,18 @@
     margin: auto;
     padding: 0px 0px 100px 0px;
 }
+.foot{
+    display: flex;
+    max-width: 1150px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+}
+.dvv{
+    background-color: #69B99D;
+}
 @media ( max-width: 500px) {
    .p1{
     display: none;
@@ -186,6 +198,14 @@
 }
 .dv6{
    margin-left: -145px;
+}
+.foot{
+    flex-direction: column;
+    margin-left: -105px;
+    gap: 50px;
+}
+.dvv2{
+    margin-left: -105px;
 }
 
 }
